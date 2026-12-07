@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "vasko zad 1/1.0.0": {
+        "runtime": {
+          "vasko zad 1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "vasko zad 1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
