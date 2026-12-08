@@ -1,0 +1,15 @@
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\bin\Debug\net10.0\Vasil zad3.exe
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\bin\Debug\net10.0\Vasil zad3.deps.json
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\bin\Debug\net10.0\Vasil zad3.runtimeconfig.json
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\bin\Debug\net10.0\Vasil zad3.dll
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\bin\Debug\net10.0\Vasil zad3.pdb
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.AssemblyInfoInputs.cache
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.AssemblyInfo.cs
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.csproj.CoreCompileInputs.cache
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.dll
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\refint\Vasil zad3.dll
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.pdb
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.genruntimeconfig.cache
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\ref\Vasil zad3.dll
+C:\Users\PC 408-11\source\repos\Vasil zad3\Vasil zad3\obj\Debug\net10.0\Vasil zad3.csproj.Up2Date
