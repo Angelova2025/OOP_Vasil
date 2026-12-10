@@ -1,0 +1,15 @@
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\bin\Debug\net10.0\vasil_interface.exe
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\bin\Debug\net10.0\vasil_interface.deps.json
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\bin\Debug\net10.0\vasil_interface.runtimeconfig.json
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\bin\Debug\net10.0\vasil_interface.dll
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\bin\Debug\net10.0\vasil_interface.pdb
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.AssemblyInfoInputs.cache
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.AssemblyInfo.cs
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.csproj.CoreCompileInputs.cache
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.dll
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\refint\vasil_interface.dll
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.pdb
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_interface.genruntimeconfig.cache
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\ref\vasil_interface.dll
+C:\Users\PC 408-11\source\repos\vasil_interface\vasil_interface\obj\Debug\net10.0\vasil_in.A63D5AD4.Up2Date
